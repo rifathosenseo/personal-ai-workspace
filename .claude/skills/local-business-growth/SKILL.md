@@ -237,7 +237,7 @@ Track:
 
 For each client, prepare:
 
-1. Business Growth Audit
+1. Business Growth Audit 
 2. Competitor Analysis
 3. Marketing Strategy
 4. 90-Day Growth Roadmap
