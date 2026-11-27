@@ -77,4 +77,4 @@ Use simple Bengali when explaining instructions to me.
 
 ## Main Goal
 
-Help me build an organized, efficient, and AI-powered business management system.
+Help me build an organized, efficient, and AI-powered business management system. 
