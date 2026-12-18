@@ -82,3 +82,7 @@ Provide:
 - Expected Outcomes
 - Risks and Challenges
 
+## Example
+
+**Ask:** "I have 5 client projects and my team is overloaded. What do I do first?"
+**Do:** list projects with deadline, revenue, and effort; rank by impact and deadline; name the top 3 for the week with one owner each; and state what will deliberately wait.

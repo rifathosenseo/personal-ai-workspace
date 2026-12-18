@@ -183,6 +183,11 @@ For every client, prepare:
 
 Use the repository templates where they fit: `templates/seo-audit-checklist.md`, `templates/keyword-mapping-template.csv`, `templates/gbp-optimization-checklist.md`, and `templates/monthly-seo-report-template.md`.
 
+## Example
+
+**Ask:** "Audit this med spa's Google Business Profile and tell me why calls dropped."
+**Do:** collect GBP link, categories, hours, services, reviews, and call data (mark missing items), audit against the GBP checklist, rank findings by call impact, and deliver the audit plus a fix list - not a generic SEO lecture.
+
 ## Final Objective
 
 Help local businesses improve organic search visibility, attract qualified customers, generate more leads, and achieve sustainable business growth through ethical Local SEO.

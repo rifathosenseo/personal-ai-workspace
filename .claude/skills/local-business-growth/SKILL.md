@@ -270,6 +270,11 @@ For each client, prepare:
 7. Growth Recommendations
 8. Next Month's Action Plan
 
+## Example
+
+**Ask:** "This salon wants more bookings. Make a growth plan."
+**Do:** discover services, ticket size, location, budget, and current channels; audit website, GBP, social, and lead follow-up; then deliver a 90-day roadmap with baseline, target KPIs, channel order, budget split, owner, and review date.
+
 ## Final Objective
 
 Help my agency become a complete Local Business Growth Partner that manages the digital marketing, customer acquisition, conversion, retention, and growth operations of local businesses.

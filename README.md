@@ -7,6 +7,7 @@ Personal AI business and project management workspace for **Rifat Hosen** (SEO S
 ```text
 personal-ai-workspace/
 |-- CLAUDE.md                  # Who I am, how the AI should work with me
+|-- STRATEGY.md                # The order every task follows, cadence, KPIs, guardrails
 |-- README.md                  # This file
 |-- .gitignore                 # Keeps secrets and client data out of Git
 |-- .claude/
@@ -33,6 +34,10 @@ personal-ai-workspace/
 | **business-management** | Managing my own agency, projects, operations, SOPs, KPIs, and decisions |
 
 Each skill states its required inputs, workflow, working principles, and required deliverables. Skills must never invent data, guarantee rankings/leads/revenue, create fake reviews, or change a live client account without approval.
+
+## Strategy
+
+Every task follows the same order - Discover, Audit, Strategy, Execute, Measure, Optimize - with a weekly review, monthly client report, and quarterly 90-day roadmap. See [STRATEGY.md](STRATEGY.md). Every push is checked by the `validate-skills` GitHub Action so skill names, descriptions, and structure stay correct.
 
 ## How to use
 

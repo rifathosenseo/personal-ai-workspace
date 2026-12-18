@@ -68,6 +68,10 @@ For every project, define:
 - Risks
 - Progress Status
 
+## Strategy
+
+Follow [STRATEGY.md](STRATEGY.md) for every task: Discover, Audit, Strategy, Execute, Measure, Optimize - research first, change second, measure always.
+
 ## Skills
 
 Use the right skill for the task; do not mix their scopes:
