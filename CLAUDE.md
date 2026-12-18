@@ -81,6 +81,7 @@ Use the right skill for the task; do not mix their scopes:
 | `.claude/skills/local-seo/` | SEO, Google Business Profile, Google Maps, keyword mapping, AEO/GEO |
 | `.claude/skills/local-business-growth/` | A client's full growth plan across website, ads, social, CRM, and retention |
 | `.claude/skills/business-management/` | My own agency, projects, operations, SOPs, and internal decisions |
+| `.claude/skills/seo-geo-sources/` | Blog research before writing: AI visibility, questions, data, quotes, trends |
 
 ## Communication
 

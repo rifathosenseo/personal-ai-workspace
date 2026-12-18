@@ -32,6 +32,7 @@ personal-ai-workspace/
 | **local-seo** | SEO audits, keyword mapping, GBP/Maps optimization, citations, reviews, AI-search visibility |
 | **local-business-growth** | A client's complete growth plan: website, ads, social, content, leads, CRM, retention, 90-day roadmap |
 | **business-management** | Managing my own agency, projects, operations, SOPs, KPIs, and decisions |
+| **seo-geo-sources** | Research before writing a blog: AI visibility, competitor analysis, user questions, statistics, expert quotes, trends |
 
 Each skill states its required inputs, workflow, working principles, and required deliverables. Skills must never invent data, guarantee rankings/leads/revenue, create fake reviews, or change a live client account without approval.
 
