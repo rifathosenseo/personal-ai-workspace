@@ -85,6 +85,7 @@ Use the right skill for the task; do not mix their scopes:
 | `.claude/skills/technical-seo-audit/` | Technical audit: crawl, indexation, schema, Core Web Vitals, prioritized fixes |
 | `.claude/skills/seo-reporting/` | Monthly/weekly client reports from GSC, GA4, GBP and ranking data |
 | `.claude/skills/ai-visibility-audit/` | AEO/GEO audit: AI citations on ChatGPT, Perplexity, Google AI, Gemini, Copilot |
+| `.claude/skills/content-brief/` | Content briefs for service, location, and blog pages before writing |
 
 ## Communication
 

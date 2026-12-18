@@ -26,6 +26,7 @@ If a step is skipped, say why. A plan without a baseline is a guess, and work wi
 | Technical problems, indexation, migration, redesign | `technical-seo-audit` |
 | Monthly/weekly client report or results summary | `seo-reporting` |
 | AI search visibility, ChatGPT/Perplexity citations, AEO/GEO | `ai-visibility-audit` |
+| Planning a service, location, or blog page before writing | `content-brief` |
 
 One task, one lead skill. If a task spans skills, the lead skill owns the plan and the other skill owns its part.
 

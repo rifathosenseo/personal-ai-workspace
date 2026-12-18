@@ -18,7 +18,8 @@ personal-ai-workspace/
 |       |-- seo-geo-sources/        # Blog research: questions, data, quotes, trends
 |       |-- seo-reporting/          # Monthly client reports, sourced numbers
 |       |-- local-business-growth/  # Client growth strategy across all channels
-|       `-- business-management/    # Internal agency/project management
+|       |-- business-management/    # Internal agency/project management
+|       `-- content-brief/          # Service page and blog briefs for writers
 |-- templates/                 # Audit, GBP, keyword mapping, monthly report
 |-- scripts/
 |   `-- validate_skills.py     # Checks every skill stays correct
@@ -37,6 +38,7 @@ personal-ai-workspace/
 | [**technical-seo-audit**](.claude/skills/technical-seo-audit/SKILL.md) | Why a site is not indexing/ranking: crawl, canonicals, schema, speed, prioritized fixes |
 | [**seo-reporting**](.claude/skills/seo-reporting/SKILL.md) | Monthly client reports: calls and bookings first, every number sourced and dated |
 | [**ai-visibility-audit**](.claude/skills/ai-visibility-audit/SKILL.md) | AEO/GEO: is the brand cited by ChatGPT, Perplexity, Google AI - and how to fix the gap |
+| [**content-brief**](.claude/skills/content-brief/SKILL.md) | Writer-ready briefs for service, location, and blog pages: intent, structure, proof, compliance, CTA |
 
 Each skill states its required inputs, workflow, working principles, and required deliverables. Skills must never invent data, guarantee rankings/leads/revenue, create fake reviews, or change a live client account without approval.
 
