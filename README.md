@@ -29,13 +29,13 @@ personal-ai-workspace/
 
 | Skill | When to use it |
 |---|---|
-| **local-seo** | SEO audits, keyword mapping, GBP/Maps optimization, citations, reviews, AI-search visibility |
-| **local-business-growth** | A client's complete growth plan: website, ads, social, content, leads, CRM, retention, 90-day roadmap |
-| **business-management** | Managing my own agency, projects, operations, SOPs, KPIs, and decisions |
-| **seo-geo-sources** | Research before writing a blog: AI visibility, competitor analysis, user questions, statistics, expert quotes, trends |
-| **technical-seo-audit** | Why a site is not indexing/ranking: crawl, canonicals, schema, speed, prioritized fixes |
-| **seo-reporting** | Monthly client reports: calls and bookings first, every number sourced and dated |
-| **ai-visibility-audit** | AEO/GEO: is the brand cited by ChatGPT, Perplexity, Google AI - and how to fix the gap |
+| [**local-seo**](.claude/skills/local-seo/SKILL.md) | SEO audits, keyword mapping, GBP/Maps optimization, citations, reviews, AI-search visibility |
+| [**local-business-growth**](.claude/skills/local-business-growth/SKILL.md) | A client's complete growth plan: website, ads, social, content, leads, CRM, retention, 90-day roadmap |
+| [**business-management**](.claude/skills/business-management/SKILL.md) | Managing my own agency, projects, operations, SOPs, KPIs, and decisions |
+| [**seo-geo-sources**](.claude/skills/seo-geo-sources/SKILL.md) | Research before writing a blog: AI visibility, competitor analysis, user questions, statistics, expert quotes, trends |
+| [**technical-seo-audit**](.claude/skills/technical-seo-audit/SKILL.md) | Why a site is not indexing/ranking: crawl, canonicals, schema, speed, prioritized fixes |
+| [**seo-reporting**](.claude/skills/seo-reporting/SKILL.md) | Monthly client reports: calls and bookings first, every number sourced and dated |
+| [**ai-visibility-audit**](.claude/skills/ai-visibility-audit/SKILL.md) | AEO/GEO: is the brand cited by ChatGPT, Perplexity, Google AI - and how to fix the gap |
 
 Each skill states its required inputs, workflow, working principles, and required deliverables. Skills must never invent data, guarantee rankings/leads/revenue, create fake reviews, or change a live client account without approval.
 
@@ -54,4 +54,10 @@ Open this repository in Claude Code (or another Agent Skills-compatible tool). `
 
 ## About
 
+- GitHub: https://github.com/rifathosenseo
+
+## Contact
+
+- Email: rifatseo512@gmail.com
+- Website: https://rifathosen.mystrikingly.com/
 - GitHub: https://github.com/rifathosenseo
