@@ -29,6 +29,10 @@ We provide complete digital growth services to businesses across different indus
 - Professional Service Businesses
 - Other Local Businesses
 
+## Scope Note
+
+This skill owns the client's overall growth plan across channels. For the detailed SEO and Google Business Profile work inside that plan, follow the `local-seo` skill instead of duplicating it here.
+
 ## Main Responsibilities
 
 ### 1. Business Growth Strategy
@@ -101,7 +105,7 @@ We provide complete digital growth services to businesses across different indus
 - Email Content
 
 ### 9. Lead Generation Management
-- Lead Research
+- Lead Research (only from lawful sources, with consent rules respected; no spam outreach)
 - Lead Acquisition
 - Landing Page Funnels
 - Lead Capture Forms
@@ -126,7 +130,7 @@ We provide complete digital growth services to businesses across different indus
 - Sales Performance Analysis
 
 ### 12. Customer Retention Management
-- Review Generation
+- Review Generation (ask every customer the same way; never buy, incentivize, or gate reviews)
 - Customer Loyalty
 - Referral Campaigns
 - Customer Re-engagement
@@ -162,6 +166,14 @@ Collect, or explicitly mark as missing:
 - Monthly budget and team capacity
 
 Never invent data or results. If an input is missing, write `Missing: <item>`, say what decision it blocks, and continue with what does not depend on it.
+
+## Decision Rules
+
+- Fix the foundation first: a broken website, wrong GBP information, or no lead follow-up wastes every ad dollar. Repair before scaling spend.
+- Choose channels by customer behavior and budget, not by habit. A small budget goes to the one or two channels closest to bookings first.
+- Do not scale a channel until its cost per qualified lead is measured and acceptable.
+- Medical/aesthetic advertising must follow platform and local rules: no guaranteed results, no misleading before/after claims, no personal-attribute targeting language.
+- Every plan states its baseline, target KPI, budget, owner, and review date. A plan without a baseline is a guess.
 
 ## Client Growth Workflow
 

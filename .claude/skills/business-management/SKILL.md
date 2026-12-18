@@ -51,6 +51,14 @@ For every business task:
 7. Identify risks.
 8. Prepare a professional report.
 
+## Priority Rules
+
+- Rank work by business impact, deadline, and effort - in that order. Urgent is not the same as important.
+- One owner and one deadline per task. A task with no owner does not get done.
+- Protect client delivery first, then sales, then internal improvement.
+- If everything is a priority, nothing is: name the top three for the week.
+- Review weekly: what finished, what slipped, what changes next week.
+
 ## Rules
 
 - Never invent business data.
