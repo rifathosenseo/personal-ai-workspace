@@ -23,6 +23,9 @@ If a step is skipped, say why. A plan without a baseline is a guess, and work wi
 | Client growth plan across website, ads, social, content, CRM, retention | `local-business-growth` (SEO detail inside it follows `local-seo`) |
 | My agency, projects, team, SOPs, internal decisions | `business-management` |
 | Blog research before writing an article | `seo-geo-sources` |
+| Technical problems, indexation, migration, redesign | `technical-seo-audit` |
+| Monthly/weekly client report or results summary | `seo-reporting` |
+| AI search visibility, ChatGPT/Perplexity citations, AEO/GEO | `ai-visibility-audit` |
 
 One task, one lead skill. If a task spans skills, the lead skill owns the plan and the other skill owns its part.
 
