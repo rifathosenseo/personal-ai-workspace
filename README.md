@@ -12,17 +12,18 @@ personal-ai-workspace/
 |-- .gitignore                 # Keeps secrets and client data out of Git
 |-- .claude/
 |   `-- skills/
-|       |-- local-seo/
-|       |   `-- SKILL.md       # Local SEO, GBP, Google Maps, AEO/GEO
-|       |-- local-business-growth/
-|       |   `-- SKILL.md       # Client growth strategy across all channels
-|       `-- business-management/
-|           `-- SKILL.md       # Internal agency/project management
-`-- templates/
-    |-- seo-audit-checklist.md
-    |-- keyword-mapping-template.csv
-    |-- gbp-optimization-checklist.md
-    `-- monthly-seo-report-template.md
+|       |-- local-seo/              # Local SEO, GBP, Google Maps, AEO/GEO
+|       |-- technical-seo-audit/    # Crawl, indexation, schema, Core Web Vitals
+|       |-- ai-visibility-audit/    # AI citations: ChatGPT, Perplexity, Google AI
+|       |-- seo-geo-sources/        # Blog research: questions, data, quotes, trends
+|       |-- seo-reporting/          # Monthly client reports, sourced numbers
+|       |-- local-business-growth/  # Client growth strategy across all channels
+|       `-- business-management/    # Internal agency/project management
+|-- templates/                 # Audit, GBP, keyword mapping, monthly report
+|-- scripts/
+|   `-- validate_skills.py     # Checks every skill stays correct
+`-- .github/workflows/
+    `-- validate-skills.yml    # Runs the check on every push
 ```
 
 ## Skills
