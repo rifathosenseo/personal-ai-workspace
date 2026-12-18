@@ -5,6 +5,7 @@ Checks:
 - Every .claude/skills/<name>/SKILL.md exists with frontmatter
 - Frontmatter name matches the folder name; no duplicate skill names
 - Description says when to use the skill
+- Every skill has Required Inputs, a Quality Check, and an Example
 - No placeholder text ([add ...], TODO, Lorem ipsum) in skills/README/CLAUDE
 - No secret-like strings (private keys, common token formats) in tracked text
 """
@@ -41,6 +42,9 @@ else:
             names[folder] = path
         if not desc_m or "use" not in desc_m.group(1).lower():
             errors.append(f"{folder}: description must say when to use the skill")
+        for section in ["## Required Inputs", "Quality Check", "## Example"]:
+            if section not in text:
+                errors.append(f"{folder}: missing required section '{section}'")
 
 PLACEHOLDERS = ["[add ", "TODO", "Lorem ipsum", "[Business Name]"]
 SECRET_PATTERNS = [r"-----BEGIN [A-Z ]*PRIVATE KEY-----", r"ghp_[A-Za-z0-9]{20,}",

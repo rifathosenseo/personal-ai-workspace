@@ -56,3 +56,8 @@ Not verified: what could not be checked and why
 
 **Ask:** "Audit this med spa website, service pages stopped indexing."
 **Do:** check robots.txt, sitemap, canonicals, and Search Console coverage for the service pages first; deliver the scored fix list with evidence, critical indexation blockers at the top.
+## Related Skills
+
+- `local-seo` for GBP/Maps and local rankings
+- `ai-visibility-audit` for AI citation gaps found during the audit
+- `seo-reporting` to report fixes and their effect to the client

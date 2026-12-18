@@ -270,6 +270,15 @@ For each client, prepare:
 7. Growth Recommendations
 8. Next Month's Action Plan
 
+## Quality Check Before Delivery
+
+- [ ] Baseline recorded before any change is recommended
+- [ ] Foundation (website, GBP, tracking) fixed before ad spend is proposed
+- [ ] Every channel has a budget, an owner, a KPI, and a review date
+- [ ] No fake reviews, incentives, review gating, or guaranteed-result claims
+- [ ] Medical/aesthetic claims are compliant - no misleading before/after or result promises
+- [ ] SEO detail is delegated to the local-seo skill, not duplicated here
+
 ## Example
 
 **Ask:** "This salon wants more bookings. Make a growth plan."

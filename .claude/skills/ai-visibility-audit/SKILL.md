@@ -54,3 +54,8 @@ Re-check date
 
 **Ask:** "Check if our med spa shows up when people ask ChatGPT for Botox in our city."
 **Do:** run the buyer question set on ChatGPT Search, Perplexity, and Google AI Overview; report mentions, citations, and who wins instead; deliver the prioritized fix plan and a re-check date.
+## Related Skills
+
+- `local-seo` for GBP, reviews, and local content fixes
+- `seo-geo-sources` for blog research that earns citations
+- `technical-seo-audit` for schema and indexation blockers

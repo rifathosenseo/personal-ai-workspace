@@ -112,6 +112,14 @@ Scan X/Twitter for high-engagement posts from the past 3 months, YouTube's top v
 - Trending content angles and audience sentiment summary
 - YouTube title patterns that earn views
 
+## Decision Rules
+
+- A blocked or rate-limited platform ends that module; record it as blocked and continue with the others. Never work around a block.
+- Quotas are targets, not licenses to invent. Fewer verified items beat a full list with guesses.
+- Prefer primary sources over aggregators; a statistic traced to its original study outranks five blogs repeating it.
+- Competitor structure is research, not a template. If every competitor covers the same angle, the gap is the article.
+- If the keyword's intent is transactional and local, flag it: a service page may serve the business better than a blog post.
+
 ## Output Format
 
 One row per keyword researched, with these columns:
@@ -154,3 +162,7 @@ Before marking research complete:
 
 **Ask:** "Research sources for a blog about Botox cost in Dallas for our med spa client."
 **Do:** confirm audience, client brand, and output sheet; run all 6 modules for that keyword and city; deliver the completed Blog Writing Resources row with AI citation gaps, real user questions, competitor gaps, verified statistics, attributed quotes, and a recommended title and H2 structure.
+## Related Skills
+
+- `ai-visibility-audit` to measure the brand before researching content
+- `local-seo` when the topic is a local service page, not a blog

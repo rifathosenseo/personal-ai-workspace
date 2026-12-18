@@ -60,3 +60,8 @@ Data gaps: anything missing or unverified
 
 **Ask:** "Prepare the monthly report for this med spa client."
 **Do:** pull GBP actions, GA4 leads, Search Console clicks, and rankings for the month vs last month; lead with calls and bookings; list dated work; flag any drop with its likely cause; close with next month priorities.
+## Related Skills
+
+- `local-seo` for the GBP/local work being reported
+- `technical-seo-audit` for technical fixes and re-audit scores
+- `ai-visibility-audit` for AI citation numbers in the report

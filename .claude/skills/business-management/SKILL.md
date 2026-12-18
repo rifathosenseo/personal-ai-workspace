@@ -82,6 +82,14 @@ Provide:
 - Expected Outcomes
 - Risks and Challenges
 
+## Quality Check Before Delivery
+
+- [ ] Every task has one owner and one deadline
+- [ ] Priorities follow impact, deadline, and effort - not whoever asked loudest
+- [ ] No client commitment is promised without checking capacity first
+- [ ] Numbers (revenue, costs, KPIs) come from records, never from memory
+- [ ] Decisions and their reasons are written down, not left in chat
+
 ## Example
 
 **Ask:** "I have 5 client projects and my team is overloaded. What do I do first?"
