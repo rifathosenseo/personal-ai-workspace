@@ -52,10 +52,6 @@ Open this repository in Claude Code (or another Agent Skills-compatible tool). `
 - Never commit passwords, API keys, tokens, or private client data. `.gitignore` blocks the common cases; check before every commit.
 - Client-facing documents in professional English; explanations to me in simple Bengali.
 
-## About
-
-- GitHub: https://github.com/rifathosenseo
-
 ## Contact
 
 - Email: rifatseo512@gmail.com
