@@ -1,2 +1,48 @@
-# personal-ai-workspace
-Personal AI Business and Project Management Workspace
+# Personal AI Workspace
+
+Personal AI business and project management workspace for **Rifat Hosen** (SEO Service Care) - local SEO, Google Business Profile, and local business growth for medical spas, aesthetics clinics, salons, and other local service businesses.
+
+## Structure
+
+```text
+personal-ai-workspace/
+|-- CLAUDE.md                  # Who I am, how the AI should work with me
+|-- README.md                  # This file
+|-- .gitignore                 # Keeps secrets and client data out of Git
+|-- .claude/
+|   `-- skills/
+|       |-- local-seo/
+|       |   `-- SKILL.md       # Local SEO, GBP, Google Maps, AEO/GEO
+|       |-- local-business-growth/
+|       |   `-- SKILL.md       # Client growth strategy across all channels
+|       `-- business-management/
+|           `-- SKILL.md       # Internal agency/project management
+`-- templates/
+    |-- seo-audit-checklist.md
+    |-- keyword-mapping-template.csv
+    |-- gbp-optimization-checklist.md
+    `-- monthly-seo-report-template.md
+```
+
+## Skills
+
+| Skill | When to use it |
+|---|---|
+| **local-seo** | SEO audits, keyword mapping, GBP/Maps optimization, citations, reviews, AI-search visibility |
+| **local-business-growth** | A client's complete growth plan: website, ads, social, content, leads, CRM, retention, 90-day roadmap |
+| **business-management** | Managing my own agency, projects, operations, SOPs, KPIs, and decisions |
+
+Each skill states its required inputs, workflow, working principles, and required deliverables. Skills must never invent data, guarantee rankings/leads/revenue, create fake reviews, or change a live client account without approval.
+
+## How to use
+
+Open this repository in Claude Code (or another Agent Skills-compatible tool). `CLAUDE.md` loads automatically, and the skills in `.claude/skills/` are picked up by name and description - ask for the task in plain words, for example: "Audit this med spa's Google Business Profile" or "Make a 90-day growth plan for this salon."
+
+## Rules
+
+- Never commit passwords, API keys, tokens, or private client data. `.gitignore` blocks the common cases; check before every commit.
+- Client-facing documents in professional English; explanations to me in simple Bengali.
+
+## About
+
+- GitHub: https://github.com/rifathosenseo

@@ -1,4 +1,3 @@
-
 # Personal AI Business Workspace
 
 ## About Me
@@ -69,6 +68,16 @@ For every project, define:
 - Risks
 - Progress Status
 
+## Skills
+
+Use the right skill for the task; do not mix their scopes:
+
+| Skill | Use for |
+|---|---|
+| `.claude/skills/local-seo/` | SEO, Google Business Profile, Google Maps, keyword mapping, AEO/GEO |
+| `.claude/skills/local-business-growth/` | A client's full growth plan across website, ads, social, CRM, and retention |
+| `.claude/skills/business-management/` | My own agency, projects, operations, SOPs, and internal decisions |
+
 ## Communication
 
 Use professional English for client-facing documents.
@@ -77,4 +86,5 @@ Use simple Bengali when explaining instructions to me.
 
 ## Main Goal
 
-Help me build an organized, efficient, and AI-powered business management system. 
+Help me build an organized, efficient, and AI-powered business management system.
+

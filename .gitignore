@@ -1,0 +1,21 @@
+# Secrets - never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+*secret*
+*token*
+
+# Client / private data
+clients/
+private/
+*.xlsx
+*.csv
+!templates/keyword-mapping-template.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

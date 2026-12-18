@@ -1,7 +1,6 @@
-
 ---
 name: local-business-growth
-description: End-to-end business growth strategy and digital growth management for local businesses across multiple industries.
+description: End-to-end client growth strategy for local businesses - audit, positioning, website, ads, social, content, lead generation, CRM, retention, and reporting across all channels. Use when a client needs an overall growth plan or 90-day roadmap. For SEO and Google Maps work only, use local-seo instead. Do not use for managing Rifat's own agency or internal projects (use business-management).
 ---
 
 # Local Business Growth Management
@@ -71,7 +70,7 @@ We provide complete digital growth services to businesses across different indus
 - GBP Optimization
 - Category Research
 - Services Optimization
-- Products Optimization
+- Products Optimization (genuine products only - do not present services as products)
 - Google Posts
 - Review Management
 - Google Maps Visibility
@@ -150,6 +149,19 @@ We provide complete digital growth services to businesses across different indus
 - Team Coordination
 - Quality Control
 - Client Reporting
+
+## Required Inputs
+
+Collect, or explicitly mark as missing:
+
+- Business name, website, location, and service areas
+- Services, priority offers, and average customer value
+- Target customers and main competitors
+- Current channels: website, GBP, ads, social, CRM
+- Current leads, calls, bookings, and conversion data with source and date
+- Monthly budget and team capacity
+
+Never invent data or results. If an input is missing, write `Missing: <item>`, say what decision it blocks, and continue with what does not depend on it.
 
 ## Client Growth Workflow
 
@@ -249,3 +261,4 @@ For each client, prepare:
 ## Final Objective
 
 Help my agency become a complete Local Business Growth Partner that manages the digital marketing, customer acquisition, conversion, retention, and growth operations of local businesses.
+

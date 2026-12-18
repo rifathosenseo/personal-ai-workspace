@@ -1,7 +1,6 @@
-
 ---
 name: business-management
-description: Manage business strategy, business operations, growth planning, decision-making and organizational development.
+description: Internal business and agency management - strategy, operations, SOPs, project planning, KPIs, and decision support for Rifat's own businesses and projects. Use when planning or managing the agency itself, a project, a team, or an internal process. Do not use for a client's marketing growth plan (use local-business-growth) or for SEO/GBP work (use local-seo).
 ---
 
 # Business Management Skill
@@ -26,6 +25,18 @@ Help me manage, develop and grow multiple business projects.
 10. Business Decision Support
 11. Resource Management
 12. Business Performance Analysis
+
+## Required Inputs
+
+Collect, or explicitly mark as missing:
+
+- Business/project name and current stage
+- Objective and deadline
+- Available budget, team, and resources
+- Current numbers (revenue, costs, leads, capacity) with source and date
+- Known risks and constraints
+
+Never invent business or financial data. If an input is missing, write `Missing: <item>`, say what decision it blocks, and continue with what does not depend on it.
 
 ## Working Process
 
@@ -62,3 +73,4 @@ Provide:
 - KPIs
 - Expected Outcomes
 - Risks and Challenges
+
