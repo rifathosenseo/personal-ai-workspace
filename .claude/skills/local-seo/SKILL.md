@@ -179,6 +179,10 @@ For every client, prepare:
 9. Monthly Performance Report
 10. Next Month Action Plan
 
+## Templates
+
+Use the repository templates where they fit: `templates/seo-audit-checklist.md`, `templates/keyword-mapping-template.csv`, `templates/gbp-optimization-checklist.md`, and `templates/monthly-seo-report-template.md`.
+
 ## Final Objective
 
 Help local businesses improve organic search visibility, attract qualified customers, generate more leads, and achieve sustainable business growth through ethical Local SEO.
